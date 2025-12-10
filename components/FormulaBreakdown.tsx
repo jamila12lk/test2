@@ -85,6 +85,14 @@ export const FormulaBreakdown: React.FC = () => {
         </p>
         <span className="text-xs bg-slate-200 px-3 py-1 rounded-full text-slate-600">ترطيب عميق + حماية</span>
       </div>
+
+      {/* Full INCI List - Essential for compliance */}
+      <div className="md:col-span-2 lg:col-span-3 mt-8 bg-slate-100 p-6 rounded-lg text-left dir-ltr">
+        <h4 className="text-xs font-bold text-slate-500 uppercase tracking-wider mb-2">Full Ingredients List (INCI)</h4>
+        <p className="text-xs text-slate-400 font-mono leading-relaxed" dir="ltr">
+          Aqua, Glycerin, Niacinamide, Propanediol, Cetearyl Alcohol, Butyrospermum Parkii Butter, Glyceryl Stearate, PEG-100 Stearate, Caprylic/Capric Triglyceride, Alpha-Arbutin, Glycolic Acid, Tranexamic Acid, Curcuma Longa Root Extract, Ascorbic Acid, Panthenol, Phenoxyethanol, Ethylhexylglycerin, Oryza Sativa Extract, Tocopheryl Acetate, Xanthan Gum.
+        </p>
+      </div>
     </div>
   );
 };
